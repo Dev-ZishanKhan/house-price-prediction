@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🏠 House Price Prediction
 ### AI/ML Engineering Internship — Task 6 | DevelopersHub Corporation
 
@@ -153,6 +152,5 @@ house-price-prediction/
 ---
 
 *DevelopersHub Corporation — AI/ML Engineering Internship 2026*
-=======
-# house-price-prediction
->>>>>>> a2bab495ec1d4d932f1a55f7cd4f8a3cc5d686fd
+
+
