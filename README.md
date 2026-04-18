@@ -112,7 +112,7 @@ A negative R² means the model performs worse than simply predicting the mean pr
 ## 🚀 How to Run
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Dev-ZishanKhan/house-price-prediction.git
+git clone https://github.com/Zishan-AI-Eng/house-price-prediction.git
 
 # 2. Navigate into the folder
 cd house-price-prediction
